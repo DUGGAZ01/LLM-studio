@@ -1,0 +1,10 @@
+# CPU-only PyTorch (Chromebook friendly). Install it first, from the CPU wheel index:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# Everything below comes from PyPI:
+transformers>=4.46
+peft>=0.13
+safetensors>=0.4
+accelerate>=0.34
+gradio>=5.0,<6
+numpy>=1.26
